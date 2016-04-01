@@ -1,4 +1,7 @@
-Selectize is maintained by volunteers and has a large amount of requests to handle. Here is how we make it easier to manage.
+Selectize is maintained by volunteers and has a large amount of requests to handle. Here is how we can make it easier to manage.
+
+## Voting
+We're going to start taking into account "positive reactions" (+1s that are the Github feature, not the comment) to assess need/support on issues and PRs. You can add your reactions to help us figure out the priority in which to processs the requests.
 
 ## Priority
 Issues and pull requests are treated in order of priority. It is assessed according to the following factors:
