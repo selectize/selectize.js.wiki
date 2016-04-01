@@ -35,7 +35,7 @@ A clear process to reproduce the issue is also good, under the form of an online
 
 * **Brokkenness**: [regression], [bug], [enhancement]
 * **Scope**: [refactor], (default) no change, \[expands scope\] (such as adding an option)
-* **Support**: [consensus], (default) no wide consensus yet
+* **Support**: [consensus], (default) no wide consensus yet, [needs thought]
 * **Component**: [dropdown], [input component], [documentation]
 
 ## Triage
