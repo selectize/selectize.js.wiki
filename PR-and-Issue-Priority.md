@@ -23,6 +23,6 @@ To sum up, the perfect PR:
 ### Issues
 * **Actionability**: [code proposed], [cause known], [cause unknown], [question]
 * **Brokkenness**: [regression], [bug], [enhancement]
-* **Scope**: [refactor], (default) no change, [expands scope] (such as adding an option)
+* **Scope**: [refactor], (default) no change, \[expands scope\] (such as adding an option)
 * **Support**: [consensus], (default) no wide consensus yet
 * **Component**: [dropdown], [input component]
