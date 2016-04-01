@@ -11,7 +11,7 @@ Issues and pull requests are treated in order of priority. It is assessed accord
 Pull requests are easiest to process, while cause-unknown issues and questions most difficult.
 
 ## Triage
-Triage is what allows us to treat the most important requests first. You can help with the triage by commenting with tags in bracket (eg. `[has-tests][enhancement]`) to make easier the work of maintainers to triage and adding tags.
+Triage is what allows us to assess the priority of a requests and thus to process the most important first. You can help with the triage and suggest tags by commenting with tags in bracket (eg. `[has-tests][enhancement]`). That will make the work of maintainers easier to triage and add tags.
 
 ### PR
 * **Has tests?**: [has tests], [drafting tests], (default) no tests
