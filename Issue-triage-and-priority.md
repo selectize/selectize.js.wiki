@@ -8,13 +8,8 @@ Issues and pull requests are treated in order of priority. It is assessed accord
 
 * **Actionability**: PR, Issue with code proposed, Issue with cause known, Issue with cause unknown, Question
 
-Pull requests are easiest to process, while cause-unknown issues and questions most difficult.
-
-## Triage
-Triage is what allows us to assess the priority of a requests and thus to process the most important first. You can help with the triage and suggest tags by commenting with tags in bracket (eg. `[has-tests][enhancement]`). That will make the work of maintainers easier to triage and add tags.
-
 ### PR
-* **Has tests?**: [has tests], [drafting tests], (default) no tests
+* (PR) **Has tests?**: [has tests], [drafting tests], (default) no tests
 * **Complexity**: [trivial], (default) medium, [complex]
 
 To sum up, the perfect PR:
@@ -25,7 +20,23 @@ To sum up, the perfect PR:
 
 ### Issues
 * **Actionability**: [code proposed], [cause known], [cause unknown], [question]
+
+Pull requests are easiest to process, while cause-unknown issues and questions most difficult.
+
+An issue can progress from cause unknown, to cause known after debugging, to a code snippet proposed,
+to a full-fledged PR.
+
+* **Reproduceability**: [failing test provided], [reproduction given], [no reproduction], [issue not understood]
+
+To be able to fix the bug, we need to be able to reproduce it consistently. At best, the reporter
+will provide a test that shows Selectize to fail (we can then add the test with a fix to the code base).
+
+A clear process to reproduce the issue is also good, under the form of an online demo (eg a Jsfiddle or Codepen) and steps to reproduce the issue. At worst, there will be no easy process given to reproduce the bug, or we won't even be able to understand what's the issue.
+
 * **Brokkenness**: [regression], [bug], [enhancement]
 * **Scope**: [refactor], (default) no change, \[expands scope\] (such as adding an option)
 * **Support**: [consensus], (default) no wide consensus yet
-* **Component**: [dropdown], [input component]
+* **Component**: [dropdown], [input component], [documentation]
+
+## Triage
+Triage is what allows us to assess the priority of a requests and thus to process the most important first. You can help with the triage and suggest tags by commenting with tags in bracket (eg. `[has-tests][enhancement]`). That will make the work of maintainers easier to triage and add the right tags.
