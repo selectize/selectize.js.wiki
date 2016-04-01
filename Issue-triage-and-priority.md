@@ -6,8 +6,6 @@ We're going to start taking into account "positive reactions" (+1s that are the 
 ## Priority
 Issues and pull requests are treated in order of priority. It is assessed according to the following factors:
 
-* **Actionability**: PR, Issue with code proposed, Issue with cause known, Issue with cause unknown, Question
-
 ### PR
 * (PR) **Has tests?**: [has tests], [drafting tests], (default) no tests
 * **Complexity**: [trivial], (default) medium, [complex]
