@@ -1,1 +1,1 @@
-Welcome to the selectize.js wiki!
+[Issue triage and priority](https://github.com/selectize/selectize.js/wiki/Issue-triage-and-priority)
