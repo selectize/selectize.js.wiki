@@ -10,7 +10,8 @@ Does this concern something of Selectize that should be fixed? (Fixing documenta
 
 Great! Now that we're ready to file our issue, we're going to need a few more things.
 
-### Give your issue a descriptive and concise title**. Make it so it's easy for people to look at the title in the issue list and have an idea what it's about. Great title often begin with a verb and say what needs to be done.
+### Give your issue a descriptive and concise title
+Make it so it's easy for people to look at the title in the issue list and have an idea what it's about. Great title often begin with a verb and say what needs to be done.
 
 Great examples include:
 
