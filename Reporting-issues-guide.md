@@ -2,13 +2,15 @@ Welcome to the Selectize bug tracker. Thank you for taking the time to make Sele
 
 First off, let's make sure your issue report belongs here.
 
-**Search** Is your issue already in the tracker? Search for the keywords of your issue. If you have an error message, try that. Remove the `is:open` flag to see if your issue has already been resolved. If you find your issue, awesome! Give it a *+1 vote* at the top, and see what can be done to close it. It's okay if you can't find the issue and it turns out there's a duplicate with other keywords, but please do make an effort first.
+### Search
+Is your issue already in the tracker? Search for the keywords of your issue. If you have an error message, try that. Remove the `is:open` flag to see if your issue has already been resolved. If you find your issue, awesome! Give it a *+1 vote* at the top, and see what can be done to close it. It's okay if you can't find the issue and it turns out there's a duplicate with other keywords, but please do make an effort first.
 
-**Confirm your report is an issue**. Does this concern something of Selectize that should be fixed? (Fixing documentation or meta counts, please just make it clear) As much as they'd like to help, maintainers don't have the time to answer questions like "does this work?" and "how do I do this?". If you're wondering whether something works, go ahead and try it. If nothing should be fixed or enhanced, but you're not sure how to do something, maybe a better place to ask would be StackOverflow.
+### Confirm your report is an issue
+Does this concern something of Selectize that should be fixed? (Fixing documentation or meta counts, please just make it clear) As much as they'd like to help, maintainers don't have the time to answer questions like "does this work?" and "how do I do this?". If you're wondering whether something works, go ahead and try it. If nothing should be fixed or enhanced, but you're not sure how to do something, maybe a better place to ask would be StackOverflow.
 
 Great! Now that we're ready to file our issue, we're going to need a few more things.
 
-**Give your issue a descriptive and concise title**. Make it so it's easy for people to look at the title in the issue list and have an idea what it's about. Great title often begin with a verb and say what needs to be done.
+### Give your issue a descriptive and concise title**. Make it so it's easy for people to look at the title in the issue list and have an idea what it's about. Great title often begin with a verb and say what needs to be done.
 
 Great examples include:
 
@@ -25,9 +27,11 @@ Not so great examples:
 
 Awesome. Now, let's describe your issue. In short, you need to describe your issue so that someone else will get a good understanding of the problem without spending a lot of time or make great effort to get into your context. Here's how.
 
-**Create a minimal working example**. At some point, someone else is going to need to try what you're doing. If the problem can be demonstrated on the official Selectize docs, give us the URL to it. Otherwise, make a JsFiddle/Codepen demonstrating the issue. Try to make it as simple as possible, remove the options and functions that don't concern the issue. Read the [Stackoverflow write-up](http://stackoverflow.com/help/mcve) on how to best create your minimal example. As a bonus, it will also help narrow down the cause of your bug!
+### Create a minimal working example
+At some point, someone else is going to need to try what you're doing. If the problem can be demonstrated on the official Selectize docs, give us the URL to it. Otherwise, make a JsFiddle/Codepen demonstrating the issue. Try to make it as simple as possible, remove the options and functions that don't concern the issue. Read the [Stackoverflow write-up](http://stackoverflow.com/help/mcve) on how to best create your minimal example. As a bonus, it will also help narrow down the cause of your bug!
 
-**Indicate the steps to reproduce and result**. Using your example, write the minimal steps that someone needs to take to trigger your bug. Write it in steps in a numbered list, the actual result, and the expected result. (If you prefer it, you can also use the Given-When-Then syntax)
+### Indicate the steps to reproduce and result
+Using your example, write the minimal steps that someone needs to take to trigger your bug. Write it in steps in a numbered list, the actual result, and the expected result. (If you prefer it, you can also use the Given-When-Then syntax)
 
 Example:
 
@@ -40,7 +44,8 @@ Example:
 >
 > Expected: Dropdown opens
 
-**Use proper formatting, especially for code.** Remember to use the Markdown syntax to highlight things such as your code.
+**Use proper formatting, especially for code
+Remember to use the Markdown syntax to highlight things such as your code.
 
 Great job! You now have a great bug report in your hands. Once in a while, review this guide, it's going to be updated.
 
