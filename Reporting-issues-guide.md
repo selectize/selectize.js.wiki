@@ -2,7 +2,7 @@ Welcome to the Selectize bug tracker. Thank you for taking the time to make Sele
 
 First off, let's make sure your issue report belongs here.
 
-### Search
+### Search for if your issue has already been submitted
 Is your issue already in the tracker? Search for the keywords of your issue. If you have an error message, try that. Remove the `is:open` flag to see if your issue has already been resolved. If you find your issue, awesome! Give it a *+1 vote* at the top, and see what can be done to close it. It's okay if you can't find the issue and it turns out there's a duplicate with other keywords, but please do make an effort first.
 
 ### Confirm your report is an issue
