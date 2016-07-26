@@ -39,8 +39,9 @@ Using your example, write the minimal steps that someone needs to take to trigge
 Example:
 
 > ### STR
+> 1. Visit `http://selectize.github.io/selectize.js/`
 > 1. Copy "let's make a bug report" into clipboard
-> 2. Click on Selectize input
+> 2. In section "Tagging", click on Selectize input
 > 3. Right-click and select "Paste"
 > 4. Press Down-arrow
 > 
