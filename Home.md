@@ -1,1 +1,1 @@
-[Issue triage and priority](https://github.com/selectize/selectize.js/wiki/Issue-triage-and-priority)
+You can see the list of pages on the right. Happy browsing!
