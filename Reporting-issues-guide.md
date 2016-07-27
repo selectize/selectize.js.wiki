@@ -29,9 +29,11 @@ Not so great examples:
 Awesome. Now, let's describe your issue. In short, you need to describe your issue so that someone else will get a good understanding of the problem without spending a lot of time or make great effort to get into your context. Here's how.
 
 ### 4 · Create a *minimal* working example
-At some point, someone else is going to need to try what you're doing. If the problem can be demonstrated on the official Selectize docs, give us the URL to it. Otherwise, make a JsFiddle/Codepen demonstrating the issue. 
+At some point, someone else is needs to try what you're doing and see the same issue. (we call that *reproduction*) If the problem can be demonstrated on the official Selectize docs, give us the URL to it. Otherwise, make a JsFiddle/Codepen demonstrating the issue. 
 
-Emphasis on the *minimal*. Try to make it as simple as possible, remove the options and functions that don't concern the issue. Read the [Stackoverflow write-up](http://stackoverflow.com/help/mcve) on how to best create your minimal example. As a bonus, it will also help narrow down the cause of your bug!
+**An issue obligatorily needs either a Selectize docs URL and heading, or a JsFiddle/Codepen demonstrating the issue** (unless it is *exceedingly* trivial).
+
+Emphasis on the *minimal*. Try to make it as simple as possible, and remove as much settings and functions while still keeping the issue demonstrated. Read the [Stackoverflow write-up](http://stackoverflow.com/help/mcve) on how to best create your minimal example. As a bonus, it will also help narrow down the cause of your bug!
 
 ### 5 · Indicate the steps to reproduce and result
 Using your example, write the minimal steps that someone needs to take to trigger your bug. Write it in steps in a numbered list, the actual result, and the expected result. (If you prefer it, you can also use the Given-When-Then syntax)
