@@ -36,6 +36,8 @@ At some point, someone else is needs to try what you're doing and see the same i
 Emphasis on the *minimal*. Try to make it as simple as possible, and remove as much settings and functions while still keeping the issue demonstrated. Read the [Stackoverflow write-up](http://stackoverflow.com/help/mcve) on how to best create your minimal example. As a bonus, it will also help narrow down the cause of your bug!
 
 ### 5 · Indicate the steps to reproduce and result
+*For more help on doing this, see our guide: [How to make a great reproduction case](https://github.com/selectize/selectize.js/wiki/How-to-make-a-great-reproduction-case)*
+
 Using your example, write the minimal steps that someone needs to take to trigger your bug. Write it in steps in a numbered list, the actual result, and the expected result. (If you prefer it, you can also use the Given-When-Then syntax) **Your steps to reproduce must imperatively be in the numbered format** or in the Given-when-then fromat.
 
 Example:
