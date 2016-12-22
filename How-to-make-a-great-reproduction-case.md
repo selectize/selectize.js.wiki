@@ -1,6 +1,6 @@
 When we triage issues, one of the first things we do is try to understand the problem and reproduce it. The best way to make it easy is to make a great **reproduction case**.
 
-A reproduction case is usually composed of three things: a **demonstration** page (demo), **steps to reproduce** (STR), and an **expectation**. To reproduce the issue, all one has to do is to open the demonstration, and execute the steps to reproduce, and verify the expectation.
+A reproduction case is usually composed of three things: a **demonstration** page (demo), **steps to reproduce** (STR), and an **expectation**. To verify and reproduce the issue, all one has to do is to open the demonstration, and execute the steps to reproduce, and verify the expectation.
 
 There seems to be a lot of confusion about what 'Steps to reproduce' are. Simply put, they are the actions that you take once the page has loaded, code included. The code you are using, for example the Selectize options, the HTML tags or the JQuery library, are not part of the STR, but rather part of the demonstration.
 
